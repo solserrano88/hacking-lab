@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Entornos y secretos
+.env
+.env.local
+*.key
+*.pem
+credentials.txt
+*_secret*
+*.token
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Datos sensibles de labs
+loot/
+flags/
+*.flag
+captures/*.pcap
