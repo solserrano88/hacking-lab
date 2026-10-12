@@ -19,5 +19,5 @@ Currently studying penetration testing.
 | Máquina | Plataforma | Vector | Acceso | Write-up |
 |---------|-----------|--------|--------|----------|
 | Kioptrix Level 1 | VulnHub | Samba CVE-2003-0201 | ✅ root | [Ver](pentesting-lab/writeups/vulnhub/kioptrix-1/README.md) |
-| Kioptrix Level 2 | VulnHub | SQLi + RCE | ⬜ | — |
+| Kioptrix Level 2 | VulnHub | SQLi + RCE | ✅ | — |
 | Kioptrix Level 3 | VulnHub | SQLi + LFI | ⬜ | — |
